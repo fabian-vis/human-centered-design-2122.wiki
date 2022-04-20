@@ -3,6 +3,53 @@
 Ik het volgende onderwerp gekozen:
 > Eric wil graag met zijn stem basishandelingen kunnen uitvoeren binnen documenten, zoals copy/paste. Hier is het de taak om uit te zoeken welke handelingen hij nog meer vaak gebruikt, en hoe je die op een voor Eric zo prettig mogelijke manier kunt laten werken.
 
-De eerste dag heb ik vooral onderzoek gedaan naar hoe ik het wil gaan aanpakken. Ik heb allereerst 
+De eerste dag heb ik vooral onderzoek gedaan naar hoe ik het wil gaan aanpakken. Ik heb allereerst gezocht naar hoe ik Voice kan implementeren in een website. Na een tijdje rond gekeken te hebben kwam ik op deze link: https://code-boxx.com/voice-commands-javascript-speech-recognition/#sec-download
+
+Ik kan niet de hele code uitleggen maar de delen die van belang zijn zijn de volgende:
+
+Hiermee wordt er een taal ingesteld:
+
+```javascript
+voice.recog.lang = "nl-nl";
+```
+
+En verderop worden de commands aangemaakt: 
+
+```javascript
+var cmd = {
+    "kopieer artikel 1": () => {
+        var content = document.getElementById('textArea1');
+        content.select();
+        document.execCommand('copy');
+        alert("Artikel 1 gekopieerd!");
+    },
+```
+
+"kopieer artikel 1" is in dit geval het gedeelte wat door de gebruiker gezegd moet worden. Daarna kan javascript function neerzetten waarin wat gedaan wordt. Hierboven word bijvoorbeeld een artikel gekopieerd.
+
+***
+
+Nadat ik met Voice tekst kon kopiëren was de volgende stap om met Voice tekst op een bepaalde plek te plakken. Ik heb op internet onderzoek gedaan naar verschillende manieren om tekst te plakken met een javascript functie. Het volgende stukje script vond ik het beste werken:
+
+```javascript
+"plak artikel 1": () => {
+        navigator.clipboard
+            .readText()
+            .then(
+                cliptext =>
+                (document.getElementById('kopieerArea1').innerText = cliptext),
+                err => console.log(err)
+                // bron https://javascript.plainenglish.io/how-to-copy-paste-text-into-clipboard-using-javascript-1bb5f96325e8
+            );
+    },
+```
+bron https://javascript.plainenglish.io/how-to-copy-paste-text-into-clipboard-using-javascript-1bb5f96325e8
+
+De volgende stap is in gesprek gaan met Eric om erachter te komen wat hij vind van het ontwerp en welke features hij er graag bij zou willen hebben.
+***
+
+
+
+
 
 
