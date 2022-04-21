@@ -39,7 +39,6 @@ Nadat ik met Voice tekst kon kopiëren was de volgende stap om met Voice tekst o
                 cliptext =>
                 (document.getElementById('kopieerArea1').innerText = cliptext),
                 err => console.log(err)
-                // bron https://javascript.plainenglish.io/how-to-copy-paste-text-into-clipboard-using-javascript-1bb5f96325e8
             );
     },
 ```
@@ -49,6 +48,9 @@ De volgende stap is in gesprek gaan met Eric om erachter te komen wat hij vind v
 ***
 
 
+### feedback Eric Donderdag 21 April
+
+houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren.
 
 
 
