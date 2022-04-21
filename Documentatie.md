@@ -50,7 +50,13 @@ De volgende stap is in gesprek gaan met Eric om erachter te komen wat hij vind v
 
 ### feedback Eric Donderdag 21 April
 
-houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren. Scrollen met twee vingers is lastig. Heeft een microsoft surface pro laptop.
+houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren. Scrollen met twee vingers is lastig. Heeft een microsoft surface pro laptop. gebruikt microsoft edge als browser.
+
+feedback opdracht:
+
+selecteren is wel een dingetje. is een beetje moeilijk uit te voeren. misschien de mogelijkheid om helemaal geen knop te hebben en dat die dan per sessie luisterd. geef als feedback dat hij aan het luisteren is. Zoeken en selecteren kan een goeie zijn.
+
+spreadsheet vaak dezelfde dingen meerdere keren kunnen kopiëren op andere plekken.
 
 
 
