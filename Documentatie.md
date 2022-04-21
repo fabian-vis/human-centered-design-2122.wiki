@@ -50,7 +50,7 @@ De volgende stap is in gesprek gaan met Eric om erachter te komen wat hij vind v
 
 ### feedback Eric Donderdag 21 April
 
-houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren.
+houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren. Scrollen met twee vingers is lastig. Heeft een microsoft surface pro laptop.
 
 
 
