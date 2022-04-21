@@ -56,7 +56,9 @@ feedback opdracht:
 
 selecteren is wel een dingetje. is een beetje moeilijk uit te voeren. misschien de mogelijkheid om helemaal geen knop te hebben en dat die dan per sessie luisterd. geef als feedback dat hij aan het luisteren is. Zoeken en selecteren kan een goeie zijn.
 
-spreadsheet vaak dezelfde dingen meerdere keren kunnen kopiëren op andere plekken.
+spreadsheet vaak dezelfde dingen meerdere keren kunnen kopiëren op andere plekken. bepaalde types data snel zou kunnen aanpassen. van het ene naar het ander bestand kopiëren klopt de opmaak dan nog wel. Dingen als bold en Italic. 
+
+dus selecteren, copy paste en bepaalde stukjes kunnen aanpassen.
 
 
 
