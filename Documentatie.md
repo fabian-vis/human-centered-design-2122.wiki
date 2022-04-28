@@ -60,6 +60,18 @@ spreadsheet vaak dezelfde dingen meerdere keren kunnen kopiëren op andere plekk
 
 dus selecteren, copy paste en bepaalde stukjes kunnen aanpassen.
 
+## Week 2
+
+Wat ik nu wil gaan maken is dat Eric doormiddel praten een gedeelte kan highlighten van text zodat deze makkelijk aanpasbaar is. Ik heb hier een hele middag aan besteed maar het is mij niet gelukt om dit te maken. Wat ik wel gemaakt heb is een plek waar tekst geplakt kan worden en dan kan Eric zoeken op een specifiek iets en dit highlighten.
+
+### wat wil ik weten van Eric
+
+Wat vind hij het design.
+Wat vind hij van de feature van het highlighten.
+Wat vind hij van de interface.
+Wat zou hij nog verder willen toevoegen.
+
+
 
 
 
