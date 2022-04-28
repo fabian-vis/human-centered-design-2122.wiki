@@ -64,12 +64,24 @@ dus selecteren, copy paste en bepaalde stukjes kunnen aanpassen.
 
 Wat ik nu wil gaan maken is dat Eric doormiddel praten een gedeelte kan highlighten van text zodat deze makkelijk aanpasbaar is. Ik heb hier een hele middag aan besteed maar het is mij niet gelukt om dit te maken. Wat ik wel gemaakt heb is een plek waar tekst geplakt kan worden en dan kan Eric zoeken op een specifiek iets (door te typen of Voice gebruiken)en dit highlighten. 
 
-### wat wil ik weten van Eric
+### Wat wil ik weten van Eric
 
 * Wat vind hij het design.
 * Wat vind hij van de feature van het highlighten.
 * Wat vind hij van de interface.
 * Wat zou hij nog verder willen toevoegen.
+
+
+## Week 2 feedback Eric
+
+legt zijn hand op de muis in een vuist vorm en leunt naar links of rechts om de muis te bedienen. Bedienen gaat vlot en gemakkelijk waarschijnlijk door jaren gebruik. De persoon in kwestie kan niet heel goed een muis bedienen dus misschien is tabben een betere optie. 
+
+Plakken op specifieke plekken is een groot pijnpunt voor diegene.
+
+**Kan niet typen en liever geen muis bedienen.**
+
+voice command: Een woord zeggen en dan meteen naar dat betreffende woord springen op de pagina.
+
 
 
 
