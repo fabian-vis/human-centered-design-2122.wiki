@@ -66,10 +66,10 @@ Wat ik nu wil gaan maken is dat Eric doormiddel praten een gedeelte kan highligh
 
 ### wat wil ik weten van Eric
 
-Wat vind hij het design.
-Wat vind hij van de feature van het highlighten.
-Wat vind hij van de interface.
-Wat zou hij nog verder willen toevoegen.
+* Wat vind hij het design.
+* Wat vind hij van de feature van het highlighten.
+* Wat vind hij van de interface.
+* Wat zou hij nog verder willen toevoegen.
 
 
 
