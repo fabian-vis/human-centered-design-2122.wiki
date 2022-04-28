@@ -88,6 +88,10 @@ Feedback van de knop als hij record. Bijvoorbeeld rood als die niet record en gr
 
 Feedback krijgen als er iets gekopieerd of geplakt is.
 
+Feedback van eigen prototype:
+
+Eric vond het specifiek highlighten van een woord in een grote lap text erg handig. Misschien nog even kijken naar layout dat de buttons niet te ver uit elkaar staan. Ook andere algemene feedback dingetjes zoals button feedback enzovoort.
+
 
 
 
