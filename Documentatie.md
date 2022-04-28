@@ -86,6 +86,7 @@ Feedback krijgen van wat je gezegd heb is erg belangrijk.
 
 Feedback van de knop als hij record. Bijvoorbeeld rood als die niet record en groen als ie aan staat.
 
+Feedback krijgen als er iets gekopieerd of geplakt is.
 
 
 
