@@ -82,6 +82,9 @@ Plakken op specifieke plekken is een groot pijnpunt voor diegene.
 
 voice command: Een woord zeggen en dan meteen naar dat betreffende woord springen op de pagina.
 
+Feedback krijgen van wat je gezegd heb is erg belangrijk.
+
+Feedback van de knop als hij record. Bijvoorbeeld rood als die niet record en groen als ie aan staat.
 
 
 
