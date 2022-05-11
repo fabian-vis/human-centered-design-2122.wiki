@@ -50,7 +50,7 @@ De volgende stap is in gesprek gaan met Eric om erachter te komen wat hij vind v
 
 ### feedback Eric Donderdag 21 April
 
-houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren. Scrollen met twee vingers is lastig. Heeft een microsoft surface pro laptop. gebruikt microsoft edge als browser.
+houdt van lezen, films, spelletjes en muziek. kan arm niet helemaal goed bewegen. heeft wel volledige controle over spieren. is niet spastisch en kan een telefoon prima besturen. Werkt bij de toegankelijkheid van de gemeente van Amsterdam. Knippen plakken is eigenlijk voor een kennis met wat minder kracht in spieren. Scrollen met twee vingers is lastig. Heeft een microsoft surface pro laptop. gebruikt microsoft edge als browser. 
 
 feedback opdracht:
 
@@ -92,6 +92,16 @@ Feedback van eigen prototype:
 
 Eric vond het specifiek highlighten van een woord in een grote lap text erg handig. Misschien nog even kijken naar layout dat de buttons niet te ver uit elkaar staan. Ook andere algemene feedback dingetjes zoals button feedback enzovoort.
 
+houd van Dungeons and dragons maar het is niet specifiek voor Eric.
+
+Week 2 resultaat: 
+
+<img width="1569" alt="Schermafbeelding 2022-05-11 om 10 12 53" src="https://user-images.githubusercontent.com/70572501/167801784-35cd337f-0f83-40b0-a36d-d4f5e393d49b.png">
+
+
+Week 3 wat ga ik doen:
+
+Ik ga het meer voor Eric maken. Ik had vernomen dat hij van Dungeons and dragons houd dus ga ik proberen een beetje die style aan te houden. Ook ga ik de feedback wat beter maken zoals bij de button en ik ga wat aan de layout veranderen. Verder denk ik niet dat ik qua technische dingen nog wat ga implementeren. Simpel weg omdat ik daar niet aan toe ga komen en het te hoog gegrepen is voor mij.
 
 
 
