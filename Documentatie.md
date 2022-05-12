@@ -107,6 +107,8 @@ Week 3 testen met Eric
 
 Feedback:
 
+Design was leuk. Grappig poppetje toegevoegd. Functionaliteit vond Eric oprecht handig dus dat was top. Alleen was de volgorde niet helemaal duidelijk. Ik had het kopieer gedeelte eigenlijk boven het zoek gedeelte moeten zetten omdat dat iets is wat eerder gedaan moet worden. Ik kwam hierachter door Eric eerst zelf door de applicatie heen te laten gaan om te kijken of die het begreep en het was duidelijk dat hij dacht dat hij eerst iets moest zoeken.
+
 
 
 
