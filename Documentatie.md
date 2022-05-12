@@ -103,5 +103,11 @@ Week 3 wat ga ik doen:
 
 Ik ga het meer voor Eric maken. Ik had vernomen dat hij van Dungeons and dragons houd dus ga ik proberen een beetje die style aan te houden. Ook ga ik de feedback wat beter maken zoals bij de button en ik ga wat aan de layout veranderen. Verder denk ik niet dat ik qua technische dingen nog wat ga implementeren. Simpel weg omdat ik daar niet aan toe ga komen en het te hoog gegrepen is voor mij.
 
+Week 3 testen met Eric
+
+Feedback:
+
+
+
 
 
